@@ -1,0 +1,27 @@
+#include <stdio.h>
+
+int main() {
+    float dia[7];
+    int i;
+    int contadorChuva = 0;
+    float porcentagem;
+
+    printf("--- Registro de Chuvas da Semana ---\n");
+
+    for(i = 0; i < 7; i++) {
+        printf("Digite a quantidade de chuva (mm) no dia %d: ", i + 1);
+        scanf("%f", &dia[i]);
+
+        if (dia[i] > 0) {
+            contadorChuva++;
+        }
+    }
+
+    porcentagem = (contadorChuva / 7.0) * 100;
+
+    printf("\n--- Resultado ---\n");
+    printf("Dias com chuva: %d\n", contadorChuva);
+    printf("Porcentagem de dias chuvosos: %.2f%%\n", porcentagem);
+
+    return 0;
+}
